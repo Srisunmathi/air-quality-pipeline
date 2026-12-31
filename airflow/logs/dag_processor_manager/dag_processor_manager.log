@@ -1,0 +1,911 @@
+[2026-12-31 10:42:04,654] {{dag_processing.py:821}} INFO - Processing files using up to 1 processes at a time 
+[2026-12-31 10:42:04,654] {{dag_processing.py:822}} INFO - Process each file at most once every 0 seconds
+[2026-12-31 10:42:04,654] {{dag_processing.py:824}} INFO - Checking for new files in /usr/local/airflow/dags every 300 seconds
+[2026-12-31 10:42:04,655] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 10:42:04,656] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:37:04.656147+00:00
+[2026-12-31 10:42:04,779] {{dag_processing.py:1029}} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-----------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/usr/local/airflow/dags/air_quality_pipeline.py                           0           1  0.11s           2026-12-31T10:42:04
+================================================================================
+[2026-12-31 10:42:16,650] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 10:42:16,650] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:37:16.650780+00:00
+[2026-12-31 10:42:28,661] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 10:42:28,662] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:37:28.662139+00:00
+[2026-12-31 10:42:36,772] {{dag_processing.py:1029}} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-----------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/usr/local/airflow/dags/air_quality_pipeline.py                           0           1  0.10s           2026-12-31T10:42:36
+================================================================================
+[2026-12-31 10:42:40,672] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 10:42:40,678] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:37:40.678541+00:00
+[2026-12-31 10:42:52,683] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 10:42:52,683] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:37:52.683597+00:00
+[2026-12-31 10:43:04,695] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 10:43:04,696] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:38:04.696220+00:00
+[2026-12-31 10:43:06,803] {{dag_processing.py:1029}} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-----------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/usr/local/airflow/dags/air_quality_pipeline.py                           0           1  0.11s           2026-12-31T10:43:06
+================================================================================
+[2026-12-31 10:43:16,706] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 10:43:16,708] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:38:16.707584+00:00
+[2026-12-31 10:43:28,711] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 10:43:28,711] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:38:28.711943+00:00
+[2026-12-31 10:43:36,823] {{dag_processing.py:1029}} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-----------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/usr/local/airflow/dags/air_quality_pipeline.py                           0           1  0.10s           2026-12-31T10:43:36
+================================================================================
+[2026-12-31 10:43:40,720] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 10:43:40,721] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:38:40.721269+00:00
+[2026-12-31 10:43:52,730] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 10:43:52,730] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:38:52.730812+00:00
+[2026-12-31 10:44:04,741] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 10:44:04,741] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:39:04.741608+00:00
+[2026-12-31 10:44:06,847] {{dag_processing.py:1029}} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-----------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/usr/local/airflow/dags/air_quality_pipeline.py                           0           1  0.10s           2026-12-31T10:44:06
+================================================================================
+[2026-12-31 10:44:16,751] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 10:44:16,752] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:39:16.752199+00:00
+[2026-12-31 10:44:28,759] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 10:44:28,760] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:39:28.760033+00:00
+[2026-12-31 10:44:36,871] {{dag_processing.py:1029}} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-----------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/usr/local/airflow/dags/air_quality_pipeline.py                           0           1  0.10s           2026-12-31T10:44:36
+================================================================================
+[2026-12-31 10:44:40,770] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 10:44:40,770] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:39:40.770864+00:00
+[2026-12-31 10:44:52,780] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 10:44:52,781] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:39:52.781051+00:00
+[2026-12-31 10:45:04,791] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 10:45:04,792] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:40:04.791992+00:00
+[2026-12-31 10:45:06,898] {{dag_processing.py:1029}} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-----------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/usr/local/airflow/dags/air_quality_pipeline.py                           0           1  0.10s           2026-12-31T10:45:06
+================================================================================
+[2026-12-31 10:45:16,803] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 10:45:16,803] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:40:16.803479+00:00
+[2026-12-31 10:45:28,813] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 10:45:28,814] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:40:28.814365+00:00
+[2026-12-31 10:45:36,926] {{dag_processing.py:1029}} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-----------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/usr/local/airflow/dags/air_quality_pipeline.py                           0           1  0.10s           2026-12-31T10:45:36
+================================================================================
+[2026-12-31 10:45:40,824] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 10:45:40,824] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:40:40.824610+00:00
+[2026-12-31 10:45:52,834] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 10:45:52,835] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:40:52.835256+00:00
+[2026-12-31 10:46:04,845] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 10:46:04,845] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:41:04.845792+00:00
+[2026-12-31 10:46:06,952] {{dag_processing.py:1029}} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-----------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/usr/local/airflow/dags/air_quality_pipeline.py                           0           1  0.10s           2026-12-31T10:46:06
+================================================================================
+[2026-12-31 10:46:16,857] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 10:46:16,857] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:41:16.857911+00:00
+[2026-12-31 10:46:28,868] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 10:46:28,869] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:41:28.869091+00:00
+[2026-12-31 10:46:36,981] {{dag_processing.py:1029}} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-----------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/usr/local/airflow/dags/air_quality_pipeline.py                           0           1  0.10s           2026-12-31T10:46:36
+================================================================================
+[2026-12-31 10:46:38,878] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 10:46:38,878] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:41:38.878742+00:00
+[2026-12-31 10:46:48,889] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 10:46:48,890] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:41:48.890470+00:00
+[2026-12-31 10:46:58,897] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 10:46:58,897] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:41:58.897522+00:00
+[2026-12-31 10:47:04,901] {{dag_processing.py:908}} INFO - Searching for files in /usr/local/airflow/dags
+[2026-12-31 10:47:04,902] {{dag_processing.py:911}} INFO - There are 1 files in /usr/local/airflow/dags
+[2026-12-31 10:47:07,008] {{dag_processing.py:1029}} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-----------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/usr/local/airflow/dags/air_quality_pipeline.py                           0           1  0.10s           2026-12-31T10:47:07
+================================================================================
+[2026-12-31 10:47:10,905] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 10:47:10,906] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:42:10.906309+00:00
+[2026-12-31 10:47:22,917] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 10:47:22,917] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:42:22.917421+00:00
+[2026-12-31 10:47:34,925] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 10:47:34,926] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:42:34.926019+00:00
+[2026-12-31 10:47:37,035] {{dag_processing.py:1029}} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-----------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/usr/local/airflow/dags/air_quality_pipeline.py                           0           1  0.11s           2026-12-31T10:47:37
+================================================================================
+[2026-12-31 10:47:46,937] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 10:47:46,937] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:42:46.937401+00:00
+[2026-12-31 10:47:58,946] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 10:47:58,946] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:42:58.946692+00:00
+[2026-12-31 10:48:07,061] {{dag_processing.py:1029}} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-----------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/usr/local/airflow/dags/air_quality_pipeline.py                           0           1  0.11s           2026-12-31T10:48:07
+================================================================================
+[2026-12-31 10:48:10,958] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 10:48:10,958] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:43:10.958712+00:00
+[2026-12-31 10:48:22,970] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 10:48:22,971] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:43:22.971234+00:00
+[2026-12-31 10:48:34,981] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 10:48:34,981] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:43:34.981556+00:00
+[2026-12-31 10:48:37,088] {{dag_processing.py:1029}} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-----------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/usr/local/airflow/dags/air_quality_pipeline.py                           0           1  0.10s           2026-12-31T10:48:37
+================================================================================
+[2026-12-31 10:48:46,992] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 10:48:46,992] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:43:46.992536+00:00
+[2026-12-31 10:48:59,001] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 10:48:59,001] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:43:59.001393+00:00
+[2026-12-31 10:49:07,112] {{dag_processing.py:1029}} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-----------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/usr/local/airflow/dags/air_quality_pipeline.py                           0           1  0.10s           2026-12-31T10:49:07
+================================================================================
+[2026-12-31 10:49:11,010] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 10:49:11,010] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:44:11.010942+00:00
+[2026-12-31 10:49:23,022] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 10:49:23,023] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:44:23.023000+00:00
+[2026-12-31 10:49:35,032] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 10:49:35,035] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:44:35.035137+00:00
+[2026-12-31 10:49:37,137] {{dag_processing.py:1029}} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-----------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/usr/local/airflow/dags/air_quality_pipeline.py                           0           1  0.10s           2026-12-31T10:49:37
+================================================================================
+[2026-12-31 10:49:47,042] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 10:49:47,042] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:44:47.042859+00:00
+[2026-12-31 10:49:57,053] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 10:49:57,054] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:44:57.054651+00:00
+[2026-12-31 10:50:07,165] {{dag_processing.py:1029}} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-----------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/usr/local/airflow/dags/air_quality_pipeline.py                           0           1  0.10s           2026-12-31T10:50:07
+================================================================================
+[2026-12-31 10:50:09,063] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 10:50:09,063] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:45:09.063266+00:00
+[2026-12-31 10:50:19,072] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 10:50:19,072] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:45:19.072407+00:00
+[2026-12-31 10:50:29,080] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 10:50:29,080] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:45:29.080661+00:00
+[2026-12-31 10:50:37,193] {{dag_processing.py:1029}} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-----------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/usr/local/airflow/dags/air_quality_pipeline.py                           0           1  0.10s           2026-12-31T10:50:37
+================================================================================
+[2026-12-31 10:50:39,090] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 10:50:39,091] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:45:39.090996+00:00
+[2026-12-31 10:50:49,099] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 10:50:49,100] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:45:49.100069+00:00
+[2026-12-31 10:50:59,111] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 10:50:59,111] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:45:59.111927+00:00
+[2026-12-31 10:51:07,222] {{dag_processing.py:1029}} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-----------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/usr/local/airflow/dags/air_quality_pipeline.py                           0           1  0.10s           2026-12-31T10:51:07
+================================================================================
+[2026-12-31 10:51:11,120] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 10:51:11,120] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:46:11.120956+00:00
+[2026-12-31 10:51:23,132] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 10:51:23,132] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:46:23.132625+00:00
+[2026-12-31 10:51:35,143] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 10:51:35,143] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:46:35.143959+00:00
+[2026-12-31 10:51:37,249] {{dag_processing.py:1029}} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-----------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/usr/local/airflow/dags/air_quality_pipeline.py                           0           1  0.10s           2026-12-31T10:51:37
+================================================================================
+[2026-12-31 10:51:47,154] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 10:51:47,154] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:46:47.154546+00:00
+[2026-12-31 10:51:59,169] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 10:51:59,170] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:46:59.170013+00:00
+[2026-12-31 10:52:05,174] {{dag_processing.py:908}} INFO - Searching for files in /usr/local/airflow/dags
+[2026-12-31 10:52:05,175] {{dag_processing.py:911}} INFO - There are 1 files in /usr/local/airflow/dags
+[2026-12-31 10:52:07,278] {{dag_processing.py:1029}} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-----------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/usr/local/airflow/dags/air_quality_pipeline.py                           0           1  0.10s           2026-12-31T10:52:07
+================================================================================
+[2026-12-31 10:52:11,179] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 10:52:11,180] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:47:11.180211+00:00
+[2026-12-31 10:52:23,188] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 10:52:23,189] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:47:23.189355+00:00
+[2026-12-31 10:52:33,199] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 10:52:33,199] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:47:33.199871+00:00
+[2026-12-31 10:52:37,308] {{dag_processing.py:1029}} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-----------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/usr/local/airflow/dags/air_quality_pipeline.py                           0           1  0.10s           2026-12-31T10:52:37
+================================================================================
+[2026-12-31 10:52:43,209] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 10:52:43,209] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:47:43.209820+00:00
+[2026-12-31 10:52:53,218] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 10:52:53,218] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:47:53.218843+00:00
+[2026-12-31 10:53:05,231] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 10:53:05,237] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:48:05.237115+00:00
+[2026-12-31 10:53:07,336] {{dag_processing.py:1029}} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-----------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/usr/local/airflow/dags/air_quality_pipeline.py                           0           1  0.10s           2026-12-31T10:53:07
+================================================================================
+[2026-12-31 10:53:17,240] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 10:53:17,240] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:48:17.240828+00:00
+[2026-12-31 10:53:29,253] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 10:53:29,253] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:48:29.253731+00:00
+[2026-12-31 10:53:37,368] {{dag_processing.py:1029}} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-----------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/usr/local/airflow/dags/air_quality_pipeline.py                           0           1  0.11s           2026-12-31T10:53:37
+================================================================================
+[2026-12-31 10:53:39,263] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 10:53:39,263] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:48:39.263413+00:00
+[2026-12-31 10:53:49,270] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 10:53:49,270] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:48:49.270895+00:00
+[2026-12-31 10:53:59,278] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 10:53:59,278] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:48:59.278778+00:00
+[2026-12-31 10:54:07,388] {{dag_processing.py:1029}} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-----------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/usr/local/airflow/dags/air_quality_pipeline.py                           0           1  0.10s           2026-12-31T10:54:07
+================================================================================
+[2026-12-31 10:54:11,287] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 10:54:11,287] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:49:11.287352+00:00
+[2026-12-31 10:54:23,296] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 10:54:23,297] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:49:23.296985+00:00
+[2026-12-31 10:54:35,307] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 10:54:35,307] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:49:35.307763+00:00
+[2026-12-31 10:54:37,414] {{dag_processing.py:1029}} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-----------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/usr/local/airflow/dags/air_quality_pipeline.py                           0           1  0.10s           2026-12-31T10:54:37
+================================================================================
+[2026-12-31 10:54:45,317] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 10:54:45,317] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:49:45.317706+00:00
+[2026-12-31 10:54:55,326] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 10:54:55,327] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:49:55.327224+00:00
+[2026-12-31 10:55:05,336] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 10:55:05,336] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:50:05.336433+00:00
+[2026-12-31 10:55:07,443] {{dag_processing.py:1029}} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-----------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/usr/local/airflow/dags/air_quality_pipeline.py                           0           1  0.11s           2026-12-31T10:55:07
+================================================================================
+[2026-12-31 10:55:17,348] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 10:55:17,349] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:50:17.349210+00:00
+[2026-12-31 10:55:29,357] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 10:55:29,357] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:50:29.357947+00:00
+[2026-12-31 10:55:37,474] {{dag_processing.py:1029}} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-----------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/usr/local/airflow/dags/air_quality_pipeline.py                           0           1  0.11s           2026-12-31T10:55:37
+================================================================================
+[2026-12-31 10:55:41,369] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 10:55:41,370] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:50:41.370236+00:00
+[2026-12-31 10:55:53,377] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 10:55:53,378] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:50:53.378035+00:00
+[2026-12-31 10:56:05,388] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 10:56:05,388] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:51:05.388687+00:00
+[2026-12-31 10:56:07,495] {{dag_processing.py:1029}} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-----------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/usr/local/airflow/dags/air_quality_pipeline.py                           0           1  0.10s           2026-12-31T10:56:07
+================================================================================
+[2026-12-31 10:56:17,401] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 10:56:17,401] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:51:17.401609+00:00
+[2026-12-31 10:56:29,412] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 10:56:29,412] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:51:29.412603+00:00
+[2026-12-31 10:56:37,524] {{dag_processing.py:1029}} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-----------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/usr/local/airflow/dags/air_quality_pipeline.py                           0           1  0.10s           2026-12-31T10:56:37
+================================================================================
+[2026-12-31 10:56:41,423] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 10:56:41,423] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:51:41.423577+00:00
+[2026-12-31 10:56:51,433] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 10:56:51,434] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:51:51.434123+00:00
+[2026-12-31 10:57:01,444] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 10:57:01,447] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:52:01.446991+00:00
+[2026-12-31 10:57:05,448] {{dag_processing.py:908}} INFO - Searching for files in /usr/local/airflow/dags
+[2026-12-31 10:57:05,449] {{dag_processing.py:911}} INFO - There are 1 files in /usr/local/airflow/dags
+[2026-12-31 10:57:07,553] {{dag_processing.py:1029}} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-----------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/usr/local/airflow/dags/air_quality_pipeline.py                           0           1  0.10s           2026-12-31T10:57:07
+================================================================================
+[2026-12-31 10:57:13,452] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 10:57:13,453] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:52:13.453193+00:00
+[2026-12-31 10:57:23,463] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 10:57:23,464] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:52:23.464211+00:00
+[2026-12-31 10:57:35,472] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 10:57:35,472] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:52:35.472409+00:00
+[2026-12-31 10:57:37,583] {{dag_processing.py:1029}} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-----------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/usr/local/airflow/dags/air_quality_pipeline.py                           0           1  0.11s           2026-12-31T10:57:37
+================================================================================
+[2026-12-31 10:57:47,480] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 10:57:47,481] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:52:47.481220+00:00
+[2026-12-31 10:57:59,489] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 10:57:59,490] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:52:59.490225+00:00
+[2026-12-31 10:58:07,601] {{dag_processing.py:1029}} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-----------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/usr/local/airflow/dags/air_quality_pipeline.py                           0           1  0.10s           2026-12-31T10:58:07
+================================================================================
+[2026-12-31 10:58:11,500] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 10:58:11,501] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:53:11.501046+00:00
+[2026-12-31 10:58:23,512] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 10:58:23,513] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:53:23.513348+00:00
+[2026-12-31 10:58:33,524] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 10:58:33,524] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:53:33.524475+00:00
+[2026-12-31 10:58:37,633] {{dag_processing.py:1029}} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-----------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/usr/local/airflow/dags/air_quality_pipeline.py                           0           1  0.10s           2026-12-31T10:58:37
+================================================================================
+[2026-12-31 10:58:43,533] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 10:58:43,533] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:53:43.533582+00:00
+[2026-12-31 10:58:53,541] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 10:58:53,541] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:53:53.541598+00:00
+[2026-12-31 10:59:05,552] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 10:59:05,552] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:54:05.552922+00:00
+[2026-12-31 10:59:07,659] {{dag_processing.py:1029}} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-----------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/usr/local/airflow/dags/air_quality_pipeline.py                           0           1  0.10s           2026-12-31T10:59:07
+================================================================================
+[2026-12-31 10:59:17,564] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 10:59:17,565] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:54:17.565296+00:00
+[2026-12-31 10:59:29,575] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 10:59:29,575] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:54:29.575853+00:00
+[2026-12-31 10:59:37,686] {{dag_processing.py:1029}} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-----------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/usr/local/airflow/dags/air_quality_pipeline.py                           0           1  0.10s           2026-12-31T10:59:37
+================================================================================
+[2026-12-31 10:59:41,586] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 10:59:41,586] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:54:41.586325+00:00
+[2026-12-31 10:59:53,597] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 10:59:53,597] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:54:53.597887+00:00
+[2026-12-31 11:00:05,609] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 11:00:05,610] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:55:05.610538+00:00
+[2026-12-31 11:00:07,715] {{dag_processing.py:1029}} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-----------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/usr/local/airflow/dags/air_quality_pipeline.py                           0           1  0.10s           2026-12-31T11:00:07
+================================================================================
+[2026-12-31 11:00:17,617] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 11:00:17,618] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:55:17.618103+00:00
+[2026-12-31 11:00:29,628] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 11:00:29,628] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:55:29.628634+00:00
+[2026-12-31 11:00:37,739] {{dag_processing.py:1029}} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-----------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/usr/local/airflow/dags/air_quality_pipeline.py                           0           1  0.10s           2026-12-31T11:00:37
+================================================================================
+[2026-12-31 11:00:41,638] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 11:00:41,639] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:55:41.638995+00:00
+[2026-12-31 11:00:53,649] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 11:00:53,649] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:55:53.649522+00:00
+[2026-12-31 11:01:05,658] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 11:01:05,658] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:56:05.658671+00:00
+[2026-12-31 11:01:07,765] {{dag_processing.py:1029}} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-----------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/usr/local/airflow/dags/air_quality_pipeline.py                           0           1  0.10s           2026-12-31T11:01:07
+================================================================================
+[2026-12-31 11:01:17,669] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 11:01:17,669] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:56:17.669561+00:00
+[2026-12-31 11:01:29,678] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 11:01:29,679] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:56:29.679358+00:00
+[2026-12-31 11:01:37,791] {{dag_processing.py:1029}} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-----------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/usr/local/airflow/dags/air_quality_pipeline.py                           0           1  0.10s           2026-12-31T11:01:37
+================================================================================
+[2026-12-31 11:01:41,689] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 11:01:41,689] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:56:41.689547+00:00
+[2026-12-31 11:01:51,698] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 11:01:51,698] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:56:51.698905+00:00
+[2026-12-31 11:02:03,706] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 11:02:03,706] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:57:03.706361+00:00
+[2026-12-31 11:02:05,707] {{dag_processing.py:908}} INFO - Searching for files in /usr/local/airflow/dags
+[2026-12-31 11:02:05,708] {{dag_processing.py:911}} INFO - There are 1 files in /usr/local/airflow/dags
+[2026-12-31 11:02:07,814] {{dag_processing.py:1029}} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-----------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/usr/local/airflow/dags/air_quality_pipeline.py                           0           1  0.10s           2026-12-31T11:02:07
+================================================================================
+[2026-12-31 11:02:13,713] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 11:02:13,713] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:57:13.713397+00:00
+[2026-12-31 11:02:23,721] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 11:02:23,721] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:57:23.721691+00:00
+[2026-12-31 11:02:35,732] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 11:02:35,732] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:57:35.732883+00:00
+[2026-12-31 11:02:37,839] {{dag_processing.py:1029}} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-----------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/usr/local/airflow/dags/air_quality_pipeline.py                           0           1  0.10s           2026-12-31T11:02:37
+================================================================================
+[2026-12-31 11:02:45,743] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 11:02:45,743] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:57:45.743433+00:00
+[2026-12-31 11:02:55,752] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 11:02:55,753] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:57:55.753288+00:00
+[2026-12-31 11:03:05,761] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 11:03:05,761] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:58:05.761782+00:00
+[2026-12-31 11:03:07,869] {{dag_processing.py:1029}} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-----------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/usr/local/airflow/dags/air_quality_pipeline.py                           0           1  0.10s           2026-12-31T11:03:07
+================================================================================
+[2026-12-31 11:03:17,773] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 11:03:17,773] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:58:17.773929+00:00
+[2026-12-31 11:03:29,788] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 11:03:29,788] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:58:29.788621+00:00
+[2026-12-31 11:03:37,900] {{dag_processing.py:1029}} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-----------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/usr/local/airflow/dags/air_quality_pipeline.py                           0           1  0.10s           2026-12-31T11:03:37
+================================================================================
+[2026-12-31 11:03:39,797] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 11:03:39,798] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:58:39.798171+00:00
+[2026-12-31 11:03:49,807] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 11:03:49,807] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:58:49.807426+00:00
+[2026-12-31 11:03:59,814] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 11:03:59,815] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:58:59.815254+00:00
+[2026-12-31 11:04:07,927] {{dag_processing.py:1029}} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-----------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/usr/local/airflow/dags/air_quality_pipeline.py                           0           1  0.10s           2026-12-31T11:04:07
+================================================================================
+[2026-12-31 11:04:11,829] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 11:04:11,829] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:59:11.829753+00:00
+[2026-12-31 11:04:23,837] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 11:04:23,837] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:59:23.837932+00:00
+[2026-12-31 11:04:35,854] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 11:04:35,855] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:59:35.855523+00:00
+[2026-12-31 11:04:37,965] {{dag_processing.py:1029}} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-----------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/usr/local/airflow/dags/air_quality_pipeline.py                           0           1  0.11s           2026-12-31T11:04:37
+================================================================================
+[2026-12-31 11:04:47,862] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 11:04:47,862] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:59:47.862803+00:00
+[2026-12-31 11:04:59,874] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 11:04:59,874] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 10:59:59.874921+00:00
+[2026-12-31 11:05:07,993] {{dag_processing.py:1029}} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-----------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/usr/local/airflow/dags/air_quality_pipeline.py                           0           1  0.11s           2026-12-31T11:05:07
+================================================================================
+[2026-12-31 11:05:11,889] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 11:05:11,889] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 11:00:11.889714+00:00
+[2026-12-31 11:05:23,900] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 11:05:23,901] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 11:00:23.901065+00:00
+[2026-12-31 11:05:35,912] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 11:05:35,912] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 11:00:35.912459+00:00
+[2026-12-31 11:05:38,019] {{dag_processing.py:1029}} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-----------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/usr/local/airflow/dags/air_quality_pipeline.py                           0           1  0.10s           2026-12-31T11:05:38
+================================================================================
+[2026-12-31 11:05:47,924] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 11:05:47,925] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 11:00:47.925124+00:00
+[2026-12-31 11:05:59,935] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 11:05:59,935] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 11:00:59.935768+00:00
+[2026-12-31 11:06:08,048] {{dag_processing.py:1029}} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-----------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/usr/local/airflow/dags/air_quality_pipeline.py                           0           1  0.10s           2026-12-31T11:06:08
+================================================================================
+[2026-12-31 11:06:11,950] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 11:06:11,951] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 11:01:11.951267+00:00
+[2026-12-31 11:06:23,961] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 11:06:23,961] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 11:01:23.961812+00:00
+[2026-12-31 11:06:35,972] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 11:06:35,973] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 11:01:35.973134+00:00
+[2026-12-31 11:06:38,079] {{dag_processing.py:1029}} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-----------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/usr/local/airflow/dags/air_quality_pipeline.py                           0           1  0.10s           2026-12-31T11:06:38
+================================================================================
+[2026-12-31 11:06:47,984] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 11:06:47,984] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 11:01:47.984886+00:00
+[2026-12-31 11:06:59,995] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 11:06:59,995] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 11:01:59.995936+00:00
+[2026-12-31 11:07:05,999] {{dag_processing.py:908}} INFO - Searching for files in /usr/local/airflow/dags
+[2026-12-31 11:07:06,000] {{dag_processing.py:911}} INFO - There are 1 files in /usr/local/airflow/dags
+[2026-12-31 11:07:08,106] {{dag_processing.py:1029}} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-----------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/usr/local/airflow/dags/air_quality_pipeline.py                           0           1  0.10s           2026-12-31T11:07:08
+================================================================================
+[2026-12-31 11:07:12,012] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 11:07:12,014] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 11:02:12.014298+00:00
+[2026-12-31 11:07:24,015] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 11:07:24,015] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 11:02:24.015706+00:00
+[2026-12-31 11:07:36,028] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 11:07:36,029] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 11:02:36.029281+00:00
+[2026-12-31 11:07:38,139] {{dag_processing.py:1029}} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-----------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/usr/local/airflow/dags/air_quality_pipeline.py                           0           1  0.11s           2026-12-31T11:07:38
+================================================================================
+[2026-12-31 11:07:48,036] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 11:07:48,037] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 11:02:48.037287+00:00
+[2026-12-31 11:08:00,046] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 11:08:00,046] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 11:03:00.046907+00:00
+[2026-12-31 11:08:08,159] {{dag_processing.py:1029}} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-----------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/usr/local/airflow/dags/air_quality_pipeline.py                           0           1  0.10s           2026-12-31T11:08:08
+================================================================================
+[2026-12-31 11:08:12,057] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 11:08:12,057] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 11:03:12.057433+00:00
+[2026-12-31 11:08:24,070] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 11:08:24,070] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 11:03:24.070723+00:00
+[2026-12-31 11:08:36,080] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 11:08:36,080] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 11:03:36.080838+00:00
+[2026-12-31 11:08:38,187] {{dag_processing.py:1029}} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-----------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/usr/local/airflow/dags/air_quality_pipeline.py                           0           1  0.10s           2026-12-31T11:08:38
+================================================================================
+[2026-12-31 11:08:48,090] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 11:08:48,090] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 11:03:48.090861+00:00
+[2026-12-31 11:09:00,101] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 11:09:00,102] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 11:04:00.102324+00:00
+[2026-12-31 11:09:08,217] {{dag_processing.py:1029}} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-----------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/usr/local/airflow/dags/air_quality_pipeline.py                           0           1  0.11s           2026-12-31T11:09:08
+================================================================================
+[2026-12-31 11:09:12,115] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 11:09:12,115] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 11:04:12.115830+00:00
+[2026-12-31 11:09:24,128] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 11:09:24,129] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 11:04:24.129622+00:00
+[2026-12-31 11:09:36,136] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 11:09:36,136] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 11:04:36.136534+00:00
+[2026-12-31 11:09:38,242] {{dag_processing.py:1029}} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-----------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/usr/local/airflow/dags/air_quality_pipeline.py                           0           1  0.10s           2026-12-31T11:09:38
+================================================================================
+[2026-12-31 11:09:48,148] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 11:09:48,149] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 11:04:48.149129+00:00
+[2026-12-31 11:10:00,160] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 11:10:00,160] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 11:05:00.160610+00:00
+[2026-12-31 11:10:08,273] {{dag_processing.py:1029}} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-----------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/usr/local/airflow/dags/air_quality_pipeline.py                           0           1  0.10s           2026-12-31T11:10:08
+================================================================================
+[2026-12-31 11:10:12,171] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 11:10:12,172] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 11:05:12.172026+00:00
+[2026-12-31 11:10:24,183] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 11:10:24,183] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 11:05:24.183900+00:00
+[2026-12-31 11:10:36,194] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 11:10:36,195] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 11:05:36.195007+00:00
+[2026-12-31 11:10:38,301] {{dag_processing.py:1029}} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-----------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/usr/local/airflow/dags/air_quality_pipeline.py                           0           1  0.10s           2026-12-31T11:10:38
+================================================================================
+[2026-12-31 11:10:48,207] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 11:10:48,207] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 11:05:48.207897+00:00
+[2026-12-31 11:10:58,217] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 11:10:58,217] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 11:05:58.217971+00:00
+[2026-12-31 11:11:08,226] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 11:11:08,227] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 11:06:08.227233+00:00
+[2026-12-31 11:11:08,337] {{dag_processing.py:1029}} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-----------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/usr/local/airflow/dags/air_quality_pipeline.py                           0           1  0.10s           2026-12-31T11:11:08
+================================================================================
+[2026-12-31 11:11:18,234] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 11:11:18,235] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 11:06:18.235217+00:00
+[2026-12-31 11:11:30,246] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 11:11:30,248] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 11:06:30.248553+00:00
+[2026-12-31 11:11:38,369] {{dag_processing.py:1029}} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-----------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/usr/local/airflow/dags/air_quality_pipeline.py                           0           1  0.11s           2026-12-31T11:11:38
+================================================================================
+[2026-12-31 11:11:42,265] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 11:11:42,266] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 11:06:42.266960+00:00
+[2026-12-31 11:11:54,269] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 11:11:54,269] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 11:06:54.269903+00:00
+[2026-12-31 11:12:06,281] {{dag_processing.py:908}} INFO - Searching for files in /usr/local/airflow/dags
+[2026-12-31 11:12:06,282] {{dag_processing.py:911}} INFO - There are 1 files in /usr/local/airflow/dags
+[2026-12-31 11:12:06,296] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 11:12:06,297] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 11:07:06.297092+00:00
+[2026-12-31 11:12:08,388] {{dag_processing.py:1029}} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-----------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/usr/local/airflow/dags/air_quality_pipeline.py                           0           1  0.10s           2026-12-31T11:12:08
+================================================================================
+[2026-12-31 11:12:18,293] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 11:12:18,293] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 11:07:18.293765+00:00
+[2026-12-31 11:12:30,303] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 11:12:30,303] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 11:07:30.303720+00:00
+[2026-12-31 11:12:38,417] {{dag_processing.py:1029}} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-----------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/usr/local/airflow/dags/air_quality_pipeline.py                           0           1  0.11s           2026-12-31T11:12:38
+================================================================================
+[2026-12-31 11:12:42,318] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 11:12:42,321] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 11:07:42.321749+00:00
+[2026-12-31 11:12:54,324] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 11:12:54,324] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 11:07:54.324858+00:00
+[2026-12-31 11:13:06,330] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 11:13:06,330] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 11:08:06.330938+00:00
+[2026-12-31 11:13:08,441] {{dag_processing.py:1029}} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-----------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/usr/local/airflow/dags/air_quality_pipeline.py                           0           1  0.11s           2026-12-31T11:13:08
+================================================================================
+[2026-12-31 11:13:18,344] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 11:13:18,344] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 11:08:18.344359+00:00
+[2026-12-31 11:13:28,353] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 11:13:28,354] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 11:08:28.354259+00:00
+[2026-12-31 11:13:38,362] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 11:13:38,362] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 11:08:38.362515+00:00
+[2026-12-31 11:13:38,473] {{dag_processing.py:1029}} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-----------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/usr/local/airflow/dags/air_quality_pipeline.py                           0           1  0.10s           2026-12-31T11:13:38
+================================================================================
+[2026-12-31 11:13:48,372] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 11:13:48,372] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 11:08:48.372372+00:00
+[2026-12-31 11:14:00,383] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 11:14:00,384] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 11:09:00.384957+00:00
+[2026-12-31 11:14:08,494] {{dag_processing.py:1029}} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-----------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/usr/local/airflow/dags/air_quality_pipeline.py                           0           1  0.10s           2026-12-31T11:14:08
+================================================================================
+[2026-12-31 11:14:12,392] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 11:14:12,393] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 11:09:12.393211+00:00
+[2026-12-31 11:14:24,401] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 11:14:24,401] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 11:09:24.401446+00:00
+[2026-12-31 11:14:34,411] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 11:14:34,412] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 11:09:34.412092+00:00
+[2026-12-31 11:14:38,521] {{dag_processing.py:1029}} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-----------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/usr/local/airflow/dags/air_quality_pipeline.py                           0           1  0.10s           2026-12-31T11:14:38
+================================================================================
+[2026-12-31 11:14:44,421] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 11:14:44,421] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 11:09:44.421744+00:00
+[2026-12-31 11:14:54,430] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 11:14:54,431] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 11:09:54.431531+00:00
+[2026-12-31 11:15:06,440] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 11:15:06,440] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 11:10:06.440384+00:00
+[2026-12-31 11:15:08,549] {{dag_processing.py:1029}} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-----------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/usr/local/airflow/dags/air_quality_pipeline.py                           0           1  0.11s           2026-12-31T11:15:08
+================================================================================
+[2026-12-31 11:15:18,450] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 11:15:18,450] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 11:10:18.450810+00:00
+[2026-12-31 11:15:30,461] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 11:15:30,462] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 11:10:30.462019+00:00
+[2026-12-31 11:15:38,574] {{dag_processing.py:1029}} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+-----------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/usr/local/airflow/dags/air_quality_pipeline.py                           0           1  0.11s           2026-12-31T11:15:38
+================================================================================
+[2026-12-31 11:15:42,470] {{dag_processing.py:1292}} INFO - Finding 'running' jobs without a recent heartbeat
+[2026-12-31 11:15:42,470] {{dag_processing.py:1296}} INFO - Failing jobs without heartbeat after 2026-12-31 11:10:42.470523+00:00

@@ -1,0 +1,63 @@
+services:
+
+  clickhouse:
+    image: yandex/clickhouse-server:latest
+    container_name: clickhouse
+    ports:
+      - "8123:8123"
+      - "9002:9000"
+    volumes:
+      - ./clickhouse/init:/docker-entrypoint-initdb.d
+      - clickhouse_data:/var/lib/clickhouse
+    networks:
+      - airquality_network
+
+  spark:
+    image: jupyter/pyspark-notebook:latest
+    container_name: spark
+    ports:
+      - "8080:8888"
+    volumes:
+      - ./spark/jobs:/home/jovyan/jobs
+      - ./data:/home/jovyan/data
+    networks:
+      - airquality_network
+
+  fastapi:
+    build: ./fastapi
+    container_name: fastapi
+    ports:
+      - "8000:8000"
+    environment:
+      API_KEY: ${API_KEY}
+      CLICKHOUSE_HOST: clickhouse
+      CLICKHOUSE_USER: ${CLICKHOUSE_USER}
+      CLICKHOUSE_PASSWORD: ${CLICKHOUSE_PASSWORD}
+      CLICKHOUSE_DB: ${CLICKHOUSE_DB}
+    depends_on:
+      - clickhouse
+    networks:
+      - airquality_network
+
+  airflow:
+    image: puckel/docker-airflow:latest
+    container_name: airflow
+    ports:
+      - "8081:8080"
+    environment:
+      AIRFLOW__CORE__LOAD_EXAMPLES: 'false'
+    volumes:
+      - ./airflow/dags:/usr/local/airflow/dags
+      - ./airflow/logs:/usr/local/airflow/logs
+      - ./data:/usr/local/airflow/data
+    user: "0:0"
+    networks:
+      - airquality_network
+
+networks:
+  airquality_network:
+    driver: bridge
+
+volumes:
+  clickhouse_data:
+  airflow_logs:
